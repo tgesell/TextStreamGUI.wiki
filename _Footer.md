@@ -1,1 +1,1 @@
-Tim Gesell | Computer Science Teacher | Fairview High School,  Boulder Colorado
+Tim Gesell | Computer Science Teacher | Fairview High School | Boulder Colorado
