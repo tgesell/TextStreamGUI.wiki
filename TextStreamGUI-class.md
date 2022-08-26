@@ -1,19 +1,19 @@
 ![image](https://user-images.githubusercontent.com/22522926/186981997-e57e12b7-fd12-4e72-a21f-6745d4326583.png)
 
 **Constructing a TextStreamGUI object:**
+<br>
+     TextStreamGUI gui = new TextStreamGUI();<br>
+     TextStreamGUI gui = new TextStreamGUI("Application Title");<br>
+<br>
+**Writing to the ConsolePanel:** <br>
+     gui.out.println("Hello World!");<br>
 
-     TextStreamGUI gui = new TextStreamGUI();
-     TextStreamGUI gui = new TextStreamGUI("Application Title");
-
-**Writing the ConsolePanel:**
-     gui.out.println("Hello World!");
-
-**Reading from the ConsolePanel using Scanner:**
-     Scanner input = new Scananer(gui.in);
-     gui.out.println("Enter your age: ");
-     int age = input.nextInt();
-     input.nextLine();
-     gui.out.println("You entered an age of: " + age);
-
-Clearing the ConsolePanel:
-     gui.clear();
+**Reading from the ConsolePanel using Scanner:** <br>
+     Scanner input = new Scananer(gui.in);<br>
+     gui.out.println("Enter your age: ");<br>
+     int age = input.nextInt();<br>
+     input.nextLine();<br>
+     gui.out.println("You entered an age of: " + age);<br>
+<br>
+Clearing the ConsolePanel: <br>
+     gui.clear();<br>
