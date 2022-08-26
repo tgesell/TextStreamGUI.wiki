@@ -15,5 +15,7 @@
      input.nextLine();<br>
      gui.out.println("You entered an age of: " + age);<br>
 <br>
-Clearing the ConsolePanel: <br>
+**Clearing the ConsolePanel:** <br>
      gui.clear();<br>
+
+You can also disable and enable console input, show a buttonPanel, and hide the buttonPanel.  See methods in the UML class diagram above.
