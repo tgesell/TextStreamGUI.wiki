@@ -4,7 +4,7 @@ Welcome to the TextStreamGUI wiki!
 </td>
 <td>
 You can find the latest release here on github.  Goto Code.  Click on Releases.
-Or just follow this link: [https://github.com/tgesell/TextStreamGUI/releases](https://github.com/tgesell/TextStreamGUI/releases)
+Or just follow this link: <a href="https://github.com/tgesell/TextStreamGUI/releases">https://github.com/tgesell/TextStreamGUI/releases</a>
 </td>
 </tr>
 
