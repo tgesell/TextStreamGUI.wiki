@@ -1,4 +1,4 @@
-If you download the latest teststreamgui release (the most recent version of the .jar file), and double click on it, it will run a very small example app created using TextStreamGUI.  
+If you download the latest TextStreamGUI release (the most recent version of the .jar file), and double click on it, it will run a very small example app created using TextStreamGUI.  
 
 To use it in your code, you will want to need to add that latest release of the .jar file to your coding project, through your IDE (IntelliJ, BlueJ, Eclipse, etc.)  
 
