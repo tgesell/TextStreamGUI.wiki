@@ -1,0 +1,59 @@
+If you download the latest teststreamgui release (the most recent version of the .jar file), and double click on it, it will run a very small example app created using TextStreamGUI.  
+
+To use it in your code, you will want to need to add that latest release of the .jar file to your coding project, through your IDE (IntelliJ, BlueJ, Eclipse, etc.)  
+
+Here is some sample code for an app that converts between units:
+
+import java.util.Scanner;
+import com.timgesell.textstreamgui.*;
+/**
+ * This class provides a menu of options, of converstions to perform.  The user 
+ * chooses one of the conversions, enters in the unit of measurement, and the
+ * app converts to the other unit of measurement.
+ *
+ * @author Tim Gesell
+ * @version 08/23/2022
+ */
+public class ConversionApp
+{
+    public static void main(String[] args)
+    {
+        TextStreamGUI gui = new TextStreamGUI("Conversion App");
+        Scanner keyboard = new Scanner(gui.in);
+
+        SingleSelectOptionModule buttons = new SingleSelectOptionModule(
+                "Conversion Selection", "Celsius to Fahrenheit", "Fahrenheit to Celsius", "Feet to Meters",
+                "Meters to Feet", "Ounces to Milliliters", "Milliliters to Ounces",
+                "EXIT");
+
+        gui.getButtonPanel().setButtonModule(buttons);
+        gui.showButtonPanel();
+
+        String selection = keyboard.nextLine();
+
+        double input = 0.0;
+        while (!selection.equals("EXIT"))
+        {
+            gui.hideButtonPanel();
+            if (selection.equals("Celsius to Fahrenheit"))
+            {
+                gui.out.println("Enter Celsius: ");
+                input = keyboard.nextDouble();
+                keyboard.nextLine();
+                double fahrenheit = input * (9.0 / 5.0) + 32;
+                gui.out.println(input + " degrees celsius is " + fahrenheit + " degrees fahrenheit");
+            }
+            if (selection.equals("Fahrenheit to Celsius"))
+            {
+                gui.out.println("Enter Fahrenheit: ");
+                input = keyboard.nextDouble();
+                keyboard.nextLine();
+                // add calculation and output for this conversion here
+            }
+            // add additional if statments for the remaining conversions here
+            gui.showButtonPanel();
+            selection = keyboard.nextLine();
+        }
+        System.exit(1);
+    }
+}
