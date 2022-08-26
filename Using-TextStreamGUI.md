@@ -4,12 +4,17 @@ To use it in your code, you will want to need to add that latest release of the 
 
 Here is some sample code for an app that converts between units:
 
+```
 import java.util.Scanner;
 import com.timgesell.textstreamgui.*;
 /**
- * This class provides a menu of options, of converstions to perform.  The user 
- * chooses one of the conversions, enters in the unit of measurement, and the
- * app converts to the other unit of measurement.
+ * This class implements an app that converts between units of measurement.
+ *  The user selects from a set of supported conversions.
+ *  They type in the first unit of measurement.
+ *  The converted unit of measurement is calculated and displayed.
+ *  This class demonstrates the use of TextStreamGUI and component classes.
+ *  Namely, it swaps out the ButtonPanel's default ButtonModule, with a new SingleSelectOptionModule.
+ *  This allows the user to choose a RadioButton selection to choose the conversion that they want to perform.
  *
  * @author Tim Gesell
  * @version 08/23/2022
@@ -57,3 +62,4 @@ public class ConversionApp
         System.exit(1);
     }
 }
+```
